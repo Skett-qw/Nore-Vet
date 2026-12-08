@@ -25,13 +25,24 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-
+<link rel="icon" type="image/png" href="images/favicon-nobre-vet.png">
+<link rel="shortcut icon" href="images/favicon-nobre-vet.ico">
   <!-- CSS -->
   <link rel="stylesheet" href="style.css">
 </head>
 
 
 <body>
+
+<!-- TELA DE CARREGAMENTO -->
+<div id="preloader">
+  <div class="preloader-content">
+    <img src="images/favicon-nobre-vet.png" alt="Nobre Vet">
+    <h2>NOBRE <span>VET</span></h2>
+    <p>Cuidado nobre para quem faz parte da família.</p>
+    <div class="loader-line"></div>
+  </div>
+</div>
 
   <header id="header">
     <div class="container">
@@ -43,7 +54,6 @@
         <a href="#inicio">Início</a>
         <a href="#sobre">A clínica</a>
         <a href="#servicos">Serviços</a>
-        <a href="#especialidades">Especialidades</a>
         <a href="#contato">Contato</a>
       </nav>
 
@@ -132,49 +142,59 @@
       </p>
     </div>
 
-    <div class="services-grid">
+   
+<div class="services-grid">
 
-      <div class="service-card">
-        <div class="service-icon">🩺</div>
-        <h3>Consultas veterinárias</h3>
-        <p>Acompanhamento clínico e avaliação completa da saúde do seu pet.</p>
-        <span class="service-number">01</span>
-      </div>
+  <div class="service-card">
+    <div class="service-icon">🩺</div>
+    <h3>Consultas veterinárias</h3>
+    <p>Acompanhamento clínico e avaliação completa da saúde do seu pet.</p>
+    <span class="service-number">01</span>
+  </div>
 
-      <div class="service-card">
-        <div class="service-icon">💉</div>
-        <h3>Vacinação</h3>
-        <p>Prevenção e acompanhamento do calendário de vacinação.</p>
-        <span class="service-number">02</span>
-      </div>
+  <div class="service-card">
+    <div class="service-icon">🔬</div>
+    <h3>Exames laboratoriais</h3>
+    <p>Exames de apoio para avaliação e acompanhamento da saúde.</p>
+    <span class="service-number">02</span>
+  </div>
 
-      <div class="service-card">
-        <div class="service-icon">🔬</div>
-        <h3>Exames laboratoriais</h3>
-        <p>Exames de apoio para avaliação e acompanhamento da saúde.</p>
-        <span class="service-number">03</span>
-      </div>
+  <div class="service-card">
+    <div class="service-icon">🩻</div>
+    <h3>Exames de Imagem</h3>
+    <p>Radiografia e ultrassonografia para auxiliar na avaliação e no diagnóstico veterinário.</p>
+    <span class="service-number">03</span>
+  </div>
 
-      <div class="service-card">
-        <div class="service-icon">🏥</div>
-        <h3>Cirurgias</h3>
-        <p>Procedimentos cirúrgicos com avaliação e acompanhamento veterinário.</p>
-        <span class="service-number">04</span>
-      </div>
+  <div class="service-card">
+    <div class="service-icon">💉</div>
+    <h3>Vacinação</h3>
+    <p>Prevenção e acompanhamento do calendário de vacinação.</p>
+    <span class="service-number">04</span>
+  </div>
 
-      <div class="service-card">
-        <div class="service-icon">🐾</div>
-        <h3>Internação</h3>
-        <p>Cuidados e acompanhamento durante a recuperação do seu melhor amigo.</p>
-        <span class="service-number">05</span>
-      </div>
+  <div class="service-card">
+    <div class="service-icon">❤️</div>
+    <h3>Especialidades</h3>
+    <p>Atendimento veterinário em diferentes áreas de especialização.</p>
+    <span class="service-number">05</span>
+  </div>
 
-      <div class="service-card">
-        <div class="service-icon">❤️</div>
-        <h3>Especialidades</h3>
-        <p>Atendimento veterinário em diferentes áreas de especialização.</p>
-        <span class="service-number">06</span>
-      </div>
+  <div class="service-card">
+    <div class="service-icon">🐾</div>
+    <h3>Internação</h3>
+    <p>Cuidados e acompanhamento durante a recuperação do seu melhor amigo.</p>
+    <span class="service-number">06</span>
+  </div>
+
+  <div class="service-card">
+    <div class="service-icon">🏥</div>
+    <h3>Cirurgias</h3>
+    <p>Procedimentos cirúrgicos com avaliação e acompanhamento veterinário.</p>
+    <span class="service-number">07</span>
+  </div>
+
+</div>
 
     </div>
   </div>
@@ -318,87 +338,6 @@
   </div>
 </section>
 
-
-   
-<section id="especialidades" class="specialties-section">
-  <div class="container">
-
-    <div class="specialties-header">
-      <span class="eyebrow">CUIDADO ESPECIALIZADO</span>
-      <h2>Especialidades para cada necessidade.</h2>
-      <p>
-        Diferentes áreas de atuação para oferecer atenção
-        especializada à saúde e ao bem-estar dos animais.
-      </p>
-    </div>
-
-    <div class="specialties-grid">
-
-      <div class="specialty-item">
-        <span class="specialty-icon">❤️</span>
-        <div>
-          <h3>Cardiologia</h3>
-          <p>Cuidados especializados com a saúde do coração.</p>
-        </div>
-        <span class="specialty-arrow">↗</span>
-      </div>
-
-      <div class="specialty-item">
-        <span class="specialty-icon">🐾</span>
-        <div>
-          <h3>Dermatologia</h3>
-          <p>Avaliação e cuidados com a pele e pelagem.</p>
-        </div>
-        <span class="specialty-arrow">↗</span>
-      </div>
-
-      <div class="specialty-item">
-        <span class="specialty-icon">🦴</span>
-        <div>
-          <h3>Ortopedia</h3>
-          <p>Atenção à saúde dos ossos e articulações.</p>
-        </div>
-        <span class="specialty-arrow">↗</span>
-      </div>
-
-      <div class="specialty-item">
-        <span class="specialty-icon">👁️</span>
-        <div>
-          <h3>Oftalmologia</h3>
-          <p>Cuidados especializados com a saúde ocular.</p>
-        </div>
-        <span class="specialty-arrow">↗</span>
-      </div>
-
-      <div class="specialty-item">
-        <span class="specialty-icon">🧠</span>
-        <div>
-          <h3>Neurologia</h3>
-          <p>Avaliação do sistema nervoso dos animais.</p>
-        </div>
-        <span class="specialty-arrow">↗</span>
-      </div>
-
-      <div class="specialty-item">
-        <span class="specialty-icon">🔬</span>
-        <div>
-          <h3>Oncologia</h3>
-          <p>Acompanhamento especializado em oncologia veterinária.</p>
-        </div>
-        <span class="specialty-arrow">↗</span>
-      </div>
-
-    </div>
-
-    <p class="specialties-disclaimer">
-      Especialidades apresentadas como exemplo demonstrativo.
-    </p>
-
-  </div>
-</section>
-
-
-    
 <section id="avaliacoes" class="reviews-section">
   <div class="container">
 
@@ -585,7 +524,6 @@
         <h3>Navegação</h3>
         <a href="#inicio">Início</a>
         <a href="#equipe">Nossa equipe</a>
-        <a href="#especialidades">Especialidades</a>
         <a href="#avaliacoes">Avaliações</a>
         <a href="#contato">Contato</a>
       </div>

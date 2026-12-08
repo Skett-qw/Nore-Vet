@@ -100,3 +100,14 @@ Aguardo o retorno!`;
     window.open(link, "_blank");
   });
 }
+
+// TELA DE CARREGAMENTO
+window.addEventListener("load", () => {
+  const preloader = document.getElementById("preloader");
+
+  if (preloader) {
+    setTimeout(() => {
+      preloader.classList.add("loaded");
+    }, 700);
+  }
+});
