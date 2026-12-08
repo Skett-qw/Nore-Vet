@@ -1377,3 +1377,54 @@ header.scrolled {
 .contact-button:hover::before {
   left: 130%;
 }
+/* CORREÇÃO DOS SERVIÇOS NO CELULAR */
+@media (max-width: 600px) {
+  .services-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    width: 100%;
+  }
+
+  .service-card {
+    width: 100%;
+    min-width: 0;
+    grid-column: auto;
+  }
+}
+@media (max-width: 600px) {
+  .services-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 0;
+    overflow: visible;
+  }
+
+  .services-grid .service-card {
+    position: relative;
+    left: auto;
+    right: auto;
+    margin: 0;
+    width: 100%;
+    min-width: 0;
+    transform: none !important;
+  }
+  /* AJUSTE DEFINITIVO DOS SERVIÇOS NO CELULAR */
+@media screen and (max-width: 700px) {
+  .services-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-auto-flow: row;
+    width: 100%;
+    gap: 18px;
+  }
+
+  .services-grid .service-card {
+    grid-column: 1 / -1 !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    transform: none;
+  }
+}
+}
